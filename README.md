@@ -6,8 +6,8 @@ Follow the six acts of Path of Exile 2, find permanent rewards and plan a charac
 
 | Module | What you get |
 | --- | --- |
-| Campaign Checklist & Tracking | Campaign, Rewards, world map icons and optional local tracking |
-| Character and Gear | Gear, build comparisons, Passive Tree and Atlas Passives |
+| Campaign Checklist & Tracking | Campaign, Rewards, world map icons, optional local tracking and act times |
+| Character and Gear | Current gear, Mobalytics guide imports, build comparisons, Passive Tree and Atlas Passives |
 
 ## Install once
 
@@ -15,9 +15,17 @@ Follow the six acts of Path of Exile 2, find permanent rewards and plan a charac
 2. Choose your modules and install. Open **Verdant** from Start. Change your selection later in **Settings → Manage modules**.
 3. In **Campaign**, choose **Set location**. A diamond marks a permanent bonus. Select a map icon for directions. **Essentials** keeps the route targets. **Full route** adds the optional encounters.
 
+## Follow a character and a guide
+
+1. For a new character, choose **Connect character → Wait for level 2** on a fresh profile before you level up. Leave Verdant open while you play the Riverbank. For an existing character, use **Find my character**. Live tracking uses the English game log. A recent Path of Building 2 character import also helps confirm bonuses and gear.
+2. In **Character → Choose guide**, paste a public Mobalytics PoE 2 build link and choose **Import all stages**. Verdant uses a separate private Edge session to request the guide’s export. No character data goes to Mobalytics. If the site asks for verification, use **Download Build File** on the guide and import the ZIP in Verdant.
+3. As you play, your current step opens automatically. Open any inferred step to see why it counted. Your own corrections take priority.
+
 ## Get updates
 
-Open **Settings → Check for updates** in the installed Windows app. Verdant downloads and verifies the update, then restarts or reloads automatically. Choose **Update now** to skip the countdown or **Later** to wait. No GitHub account or ZIP extraction is needed.
+**On 1.3.0 or 1.3.1**, open **Settings → Check for updates**. Once the update is verified, choose **Update now** or let the 10-second countdown finish. Verdant will restart with your profiles and selected modules.
+
+**From 1.3.3**, Verdant checks at launch. Choose **See what’s new** to read the changes, then **Download and install** or **Later**. You can also check manually in Settings. No GitHub account or ZIP extraction is needed.
 
 **Already on 1.2 or earlier?** Close Verdant and run the installer above once. Select your preferred modules. If you used the browser copy, save a private backup in Profiles first and load it in the installed app.
 
