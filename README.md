@@ -2,18 +2,20 @@
 
 [**Download Verdant-Setup.exe**](https://github.com/bradfordbolin/verdant-poe2-releases/releases/latest/download/Verdant-Setup.exe) · [Release notes](https://github.com/bradfordbolin/verdant-poe2-releases/releases/latest)
 
-Follow the six acts of Path of Exile 2, find permanent rewards and plan a character. You can install either part or both.
+Follow Path of Exile 2 from the Riverbank into the Atlas, find permanent rewards and plan a character. You can install either module or both.
+
+**Already have Verdant?** In the Windows app, choose **Settings → Check for updates**. On 1.3.3 or 1.3.4, review the changes and choose **Download and install**.
 
 | Module | What you get |
 | --- | --- |
-| Campaign Checklist & Tracking | Campaign, Rewards, world map icons, optional local tracking and act times |
+| Campaign Checklist & Tracking | Campaign, Rewards, Endgame, world map icons, optional local tracking and act times |
 | Character and Gear | Current gear, Mobalytics guide imports, build comparisons, Passive Tree and Atlas Passives |
 
 ## Install once
 
 1. Open **Verdant-Setup.exe** on 64-bit Windows 10 or 11. The installer requires an internet connection for a one-time download from [Node.js](https://nodejs.org/) of about 91 MB. The app uses [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
 2. Choose your modules and install. Open **Verdant** from Start. Change your selection later in **Settings → Manage modules**.
-3. In **Campaign**, choose **Set location**. A diamond marks a permanent bonus. Select a map icon for directions. **Essentials** keeps the route targets. **Full route** adds the optional encounters.
+3. With the campaign module, choose **Set location**. A diamond marks a permanent bonus. Select a map icon for directions. **Essentials** keeps the route targets. **Full route** adds the optional encounters.
 
 ## Follow a character and a guide
 
@@ -21,13 +23,19 @@ Follow the six acts of Path of Exile 2, find permanent rewards and plan a charac
 2. In **Character → Choose guide**, paste a public Mobalytics PoE 2 build link and choose **Import all stages**. Verdant uses a separate private Edge session to request the guide’s export. No character data goes to Mobalytics. If the site asks for verification, use **Download Build File** on the guide and import the ZIP in Verdant.
 3. As you play, your current step opens automatically. Open any inferred step to see why it counted. Your own corrections take priority.
 
+## New in [1.4.0](https://github.com/bradfordbolin/verdant-poe2-releases/releases/tag/v1.4.0)
+
+1. **Open in browser.** Choose **Settings → Open in browser** on Windows and keep the app running. Both windows share your progress, builds and gear on this PC. Choose **Settings → Return to app** to switch back.
+2. **Update one item.** The game log reports your level. Gear comes from the last matching Path of Building 2 import. To update a slot between imports, hover over the equipped item in the English game client, press **Ctrl+C**, then paste in **Character → Equipment** and choose **Mark as equipped**. You can also enable the **Ctrl+Shift+F11** shortcut in Settings.
+3. **Endgame.** After Act VI, follow 71 objectives across 11 quests, including the Atlas story and Conquerors. Live tracking can open directions when you arrive. Confirm kills and quest items yourself. Choose **Back to campaign** to revisit earlier rewards.
+
 ## Get updates
 
 **On 1.3.0 or 1.3.1**, open **Settings → Check for updates**. Once the update is verified, choose **Update now** or let the 10-second countdown finish. Verdant will restart with your profiles and selected modules.
 
-**From 1.3.3**, Verdant checks at launch. Choose **See what’s new** to read the changes, then **Download and install** or **Later**. You can also check manually in Settings. No GitHub account or ZIP extraction is needed.
+**On 1.3.3 and later**, Verdant checks at launch. Choose **See what’s new** to read the changes, then **Download and install** or **Later**. You can also check manually in Settings. No GitHub account or ZIP extraction is needed.
 
-**Already on 1.2 or earlier?** Close Verdant and run the installer above once. Select your preferred modules. If you used the browser copy, save a private backup in Profiles first and load it in the installed app.
+**Already on 1.2 or earlier?** Close Verdant and run the installer above once. Select your preferred modules. If you used the standalone browser copy, save a private backup in Profiles first and load it in the installed app.
 
 The installer has no Windows publisher certificate, so Windows may show an unknown publisher warning. Compare its SHA-256 checksum with the one in the release notes. In-app updates use a separate Verdant signature.
 
