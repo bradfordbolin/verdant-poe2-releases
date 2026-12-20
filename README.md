@@ -2,14 +2,15 @@
 
 [**Download Verdant-Setup.exe**](https://github.com/bradfordbolin/verdant-poe2-releases/releases/latest/download/Verdant-Setup.exe) · [Release notes](https://github.com/bradfordbolin/verdant-poe2-releases/releases/latest)
 
-Follow Path of Exile 2 from the Riverbank into the Atlas, find permanent rewards and plan a character. You can install either module or both.
+Follow Path of Exile 2 from the Riverbank into the Atlas, compare your gear with a build and check crafting odds before spending currency. Install any combination of the three modules.
 
-**Already have Verdant?** In the Windows app, choose **Settings → Check for updates**. On 1.3.3 or 1.3.4, review the changes and choose **Download and install**.
+**Already have Verdant?** In the Windows app, choose **Settings → Check for updates**. On 1.3.3 or later, review the changes and choose **Download and install**. After the restart, open **Settings → Manage modules**, select **Crafting Calculator** and choose **Apply changes**. Your current modules stay selected.
 
 | Module | What you get |
 | --- | --- |
 | Campaign Checklist & Tracking | Campaign, Rewards, Endgame, world map icons, optional local tracking and act times |
 | Character and Gear | Current gear, Mobalytics guide imports, build comparisons, Passive Tree and Atlas Passives |
+| Crafting Calculator | Imported items, modifier tiers, crafting odds, currency costs and saved setups |
 
 ## Install once
 
@@ -23,7 +24,13 @@ Follow Path of Exile 2 from the Riverbank into the Atlas, find permanent rewards
 2. In **Character → Choose guide**, paste a public Mobalytics PoE 2 build link and choose **Import all stages**. Verdant uses a separate private Edge session to request the guide’s export. No character data goes to Mobalytics. If the site asks for verification, use **Download Build File** on the guide and import the ZIP in Verdant.
 3. As you play, your current step opens automatically. Open any inferred step to see why it counted. Your own corrections take priority.
 
-## New in [1.4.0](https://github.com/bradfordbolin/verdant-poe2-releases/releases/tag/v1.4.0)
+## Try [Crafting in 1.5.1](https://github.com/bradfordbolin/verdant-poe2-releases/releases/tag/v1.5.1)
+
+1. Open **Crafting**. Press **Ctrl+C** over an item in the English game client, then **Ctrl+V** in Verdant. You can also choose a base or open an equipped item in Character and select **Check crafting odds**.
+2. Confirm the existing rolls, select a method and choose the modifier and tier you want. **Plan a budget** shows how the odds change over several attempts with the same starting item.
+3. **Compare with Craft of Exile** shows a reference result when available. Community weights are estimates. Verdant uses data from Krakenbul and the Prohibited Library and checks it against [Craft of Exile](https://beta.craftofexile.com/about?game=poe2).
+
+## Browser, equipment and endgame
 
 1. **Open in browser.** Choose **Settings → Open in browser** on Windows and keep the app running. Both windows share your progress, builds and gear on this PC. Choose **Settings → Return to app** to switch back.
 2. **Update one item.** The game log reports your level. Gear comes from the last matching Path of Building 2 import. To update a slot between imports, hover over the equipped item in the English game client, press **Ctrl+C**, then paste in **Character → Equipment** and choose **Mark as equipped**. You can also enable the **Ctrl+Shift+F11** shortcut in Settings.
